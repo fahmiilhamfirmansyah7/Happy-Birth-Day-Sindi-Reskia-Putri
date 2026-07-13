@@ -1,0 +1,1 @@
+document.getElementById('btn').onclick=()=>{document.getElementById('letter').classList.toggle('hidden');};
